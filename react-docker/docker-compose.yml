@@ -1,0 +1,8 @@
+services:
+  shashank:
+    build: .
+    ports:
+      - 8000:5173
+    volumes:
+      - .:/app
+      - /app/node_modules
